@@ -1,0 +1,10 @@
+{
+  "name": "hdig",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HDIG Platform Wireframe Demo",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site — no build step required'"
+  }
+}
